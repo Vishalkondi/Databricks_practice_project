@@ -1,0 +1,20 @@
+bundle:
+  name: dab-orders
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    default: dev
+  schema:
+    description: Schema to write to
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-e2d405c0-bb8e.cloud.databricks.com
+    variables:
+      schema: dab_dev
